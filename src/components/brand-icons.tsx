@@ -1,6 +1,6 @@
 import type { SVGProps } from "react";
 
-// Brand icons (lucide v1 dropped these for trademark reasons).
+// Brand icons (lucide v1 dropped these for trademark reasons). improvements needed in the ui so done now
 export function GithubIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
